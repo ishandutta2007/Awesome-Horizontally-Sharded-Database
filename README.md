@@ -54,82 +54,82 @@ The global distributed and horizontally sharded database market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Apache-2.0 distributed column-oriented OLAP database supporting `Distributed` tables, `ReplicatedMergeTree` shards, and asynchronous multi-master sharded ingestion.
 
-- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Apache-2.0 CNCF graduated MySQL-compatible NewSQL layer in Go featuring automatic range-based Region splitting and HTAP analytics.
 
-- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   BSL-1.1 / open-source cloud-native distributed SQL database written in Go automatically splitting data into 64 MB Raft-replicated ranges with survivable multi-region consensus.
 
-- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   BSL-1.1 modern multi-threaded in-memory data store supporting hash-slot sharded (`16,384` slots) distributed clusters with high throughput.
 
-- **[MongoDB Community Server (`mongodb/mongo`)](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
+- **[MongoDB Community Server (`mongodb/mongo`)](https://github.com/mongodb/mongo)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
   SSPL-1.0 document database supporting self-hosted `mongos` router, config-server replica set, and sharded `mongod` clusters with hashed and ranged shard keys.
 
-- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   BSD-3-Clause Linux Foundation open-source in-memory key-value store supporting hash-slot sharded (`16,384` slots) distributed clusters.
 
-- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated Apache-2.0 database clustering and horizontal sharding middleware for MySQL (powering Slack, YouTube, and PlanetScale) with transparent query routing, connection pooling, and VReplication resharding.
 
-- **[Apache ShardingSphere (`apache/shardingsphere`)](https://github.com/apache/shardingsphere)** [![GitHub stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
+- **[Apache ShardingSphere (`apache/shardingsphere`)](https://github.com/apache/shardingsphere)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
   Apache-2.0 distributed database ecosystem acting as a transparent proxy or JDBC driver to horizontally shard, read-write split, and encrypt existing MySQL, PostgreSQL, and SQL Server databases.
 
-- **[rqlite (`rqlite/rqlite`)](https://github.com/rqlite/rqlite)** [![GitHub stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
+- **[rqlite (`rqlite/rqlite`)](https://github.com/rqlite/rqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
   MIT-licensed lightweight, Raft-replicated distributed SQLite engine ideal for edge and control-plane metadata clustering.
 
-- **[QuestDB (`questdb/questdb`)](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB (`questdb/questdb`)](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   Apache-2.0 high-performance time-series database with time-partitioned storage, SIMD-accelerated SQL queries, and horizontal replication/sharding support.
 
-- **[TiKV (`tikv/tikv`)](https://github.com/tikv/tikv)** [![GitHub stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
+- **[TiKV (`tikv/tikv`)](https://github.com/tikv/tikv)** [![GitHub_Stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
   Apache-2.0 CNCF graduated distributed transactional key-value store written in Rust, powering TiDB with Raft consensus and automatic Region splitting.
 
-- **[FoundationDB (`apple/foundationdb`)](https://github.com/apple/foundationdb)** [![GitHub stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
+- **[FoundationDB (`apple/foundationdb`)](https://github.com/apple/foundationdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
   Apache-2.0 distributed, ordered key-value store engineered by Apple with strict serializability, deterministic simulation testing, and automatic range partitioning across clusters.
 
-- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   Apache-2.0 MPP real-time analytical database utilizing hash-bucketed tablets and vectorized execution engines to scale sub-second OLAP queries horizontally across dozens of nodes.
 
-- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub_Stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
   AGPL-3.0 high-performance C++ rewrite of Apache Cassandra utilizing a shared-nothing, shard-per-core Seastar architecture to eliminate JVM garbage collection pauses and maximize NVMe IOPS.
 
-- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Apache-2.0 community-driven distributed search and analytics engine horizontally partitioning documents across primary and replica Lucene shards with SQL/PPL and vector search.
 
-- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   AGPL-3.0 PostgreSQL extension transforming Postgres into a horizontally sharded distributed database via hash-distributed tables, reference tables, and parallel scatter-gather execution.
 
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   Apache-2.0 next-generation sub-second MPP analytical database with vectorized execution, hash-bucketed tablet sharding, and real-time mutable data updates.
 
-- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Apache-2.0 high-performance distributed SQL database reusing the PostgreSQL query layer atop a Raft-replicated, auto-sharded DocDB storage engine for geo-distributed OLTP.
 
-- **[OceanBase (`oceanbase/oceanbase`)](https://github.com/oceanbase/oceanbase)** [![GitHub stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=social&color=white)](https://github.com/oceanbase/oceanbase/stargazers)  
+- **[OceanBase (`oceanbase/oceanbase`)](https://github.com/oceanbase/oceanbase)** [![GitHub_Stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=social&color=white)](https://github.com/oceanbase/oceanbase/stargazers)  
   Apache-2.0 enterprise-grade distributed relational database built in C++ with Paxos consensus, LSM-tree storage, MySQL/Oracle compatibility, and automatic partition load balancing.
 
-- **[Apache Cassandra (`apache/cassandra`)](https://github.com/apache/cassandra)** [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
+- **[Apache Cassandra (`apache/cassandra`)](https://github.com/apache/cassandra)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
   Apache-2.0 masterless, ring-based distributed wide-column NoSQL database utilizing consistent hashing and tunable quorum consistency for linear write scalability across global data centers.
 
-- **[Apache CouchDB (`apache/couchdb`)](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
+- **[Apache CouchDB (`apache/couchdb`)](https://github.com/apache/couchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   Apache-2.0 distributed JSON document database implementing Dynamo-style consistent-hashing shard rings (`q` and `n` factors) and bi-directional multi-master replication.
 
-- **[Apache Pinot (`apache/pinot`)](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot (`apache/pinot`)](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   Apache-2.0 real-time distributed OLAP datastore designed for low-latency, high-throughput analytical queries over sharded segments from Kafka and batch sources.
 
-- **[CrateDB (`crate/crate`)](https://github.com/crate/crate)** [![GitHub stars](https://img.shields.io/github/stars/crate/crate?style=social&color=white)](https://github.com/crate/crate/stargazers)  
+- **[CrateDB (`crate/crate`)](https://github.com/crate/crate)** [![GitHub_Stars](https://img.shields.io/github/stars/crate/crate?style=social&color=white)](https://github.com/crate/crate/stargazers)  
   Apache-2.0 distributed SQL database combining relational SQL querying with Lucene-backed automatic sharding and partitioning for high-ingest time-series and IoT workloads.
 
-- **[Dqlite (`canonical/dqlite`)](https://github.com/canonical/dqlite)** [![GitHub stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
+- **[Dqlite (`canonical/dqlite`)](https://github.com/canonical/dqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
   LGPL-3.0 fast, embedded, persistent SQL database with Raft consensus by Canonical, ideal for fault-tolerant edge and cluster metadata.
 
-- **[PgCat (`postgresml/pgcat`)](https://github.com/postgresml/pgcat)** [![GitHub stars](https://img.shields.io/github/stars/postgresml/pgcat?style=social&color=white)](https://github.com/postgresml/pgcat/stargazers)  
+- **[PgCat (`postgresml/pgcat`)](https://github.com/postgresml/pgcat)** [![GitHub_Stars](https://img.shields.io/github/stars/postgresml/pgcat?style=social&color=white)](https://github.com/postgresml/pgcat/stargazers)  
   MIT-licensed next-generation PostgreSQL pooler and sharding proxy written in Rust supporting query-based horizontal shard routing, automated failover, and read-replica load balancing.
 
-- **[SPQR (`pg-sharding/spqr`)](https://github.com/pg-sharding/spqr)** [![GitHub stars](https://img.shields.io/github/stars/pg-sharding/spqr?style=social&color=white)](https://github.com/pg-sharding/spqr/stargazers)  
+- **[SPQR (`pg-sharding/spqr`)](https://github.com/pg-sharding/spqr)** [![GitHub_Stars](https://img.shields.io/github/stars/pg-sharding/spqr?style=social&color=white)](https://github.com/pg-sharding/spqr/stargazers)  
   BSD-3-Clause stateless router and distributed coordinator written in Go engineered specifically for horizontal sharding of PostgreSQL clusters with online shard migration.
 
 ## ⭐ Star History
